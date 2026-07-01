@@ -1,0 +1,128 @@
+[
+  {
+    "makanan_id": "ayam_goreng",
+    "bahan": [
+      "Ayam",
+      "Bawang Merah",
+      "Bawang Putih",
+      "Cabai Merah",
+      "Jahe",
+      "Lengkuas",
+      "Kunyit",
+      "Santan",
+      "Minyak Goreng"
+    ]
+  },
+  {
+    "makanan_id": "ayam_pop",
+    "bahan": [
+      "Ayam",
+      "Air Kelapa",
+      "Bawang Putih",
+      "Bawang Merah",
+      "Jahe",
+      "Serai",
+      "Daun Salam",
+      "Daun Jeruk",
+      "Minyak Goreng"
+    ]
+  },
+  {
+    "makanan_id": "daging_rendang",
+    "bahan": [
+      "Daging Sapi",
+      "Santan",
+      "Cabai Merah",
+      "Bawang Merah",
+      "Bawang Putih",
+      "Jahe",
+      "Lengkuas",
+      "Kunyit",
+      "Daun Jeruk",
+      "Serai"
+    ]
+  },
+  {
+    "makanan_id": "dendeng_batokok",
+    "bahan": [
+      "Daging Sapi",
+      "Cabai Merah",
+      "Cabai Hijau",
+      "Bawang Merah",
+      "Bawang Putih",
+      "Air Asam Jawa",
+      "Minyak Goreng"
+    ]
+  },
+  {
+    "makanan_id": "gulai_ikan",
+    "bahan": [
+      "Ikan Kakap",
+      "Santan",
+      "Bawang Merah",
+      "Bawang Putih",
+      "Cabai Merah",
+      "Kunyit",
+      "Jahe",
+      "Lengkuas",
+      "Serai",
+      "Asam Kandis"
+    ]
+  },
+  {
+    "makanan_id": "gulai_tambusu",
+    "bahan": [
+      "Usus Sapi",
+      "Telur Ayam",
+      "Tahu",
+      "Santan",
+      "Bawang Merah",
+      "Bawang Putih",
+      "Cabai Merah",
+      "Kunyit",
+      "Jahe",
+      "Lengkuas",
+      "Kemiri"
+    ]
+  },
+  {
+    "makanan_id": "gulai_tunjang",
+    "bahan": [
+      "Kikil Sapi",
+      "Santan",
+      "Bawang Merah",
+      "Bawang Putih",
+      "Cabai Merah",
+      "Kunyit",
+      "Jahe",
+      "Lengkuas",
+      "Kemiri",
+      "Ketumbar"
+    ]
+  },
+  {
+    "makanan_id": "telur_balado",
+    "bahan": [
+      "Telur Ayam",
+      "Cabai Merah",
+      "Bawang Merah",
+      "Bawang Putih",
+      "Tomat",
+      "Minyak Goreng"
+    ]
+  },
+  {
+    "makanan_id": "telur_dadar",
+    "bahan": [
+      "Telur Ayam",
+      "Bebek Telur",
+      "Kelapa Parut",
+      "Tepung Beras",
+      "Daun Bawang",
+      "Cabai Merah",
+      "Bawang Merah",
+      "Bawang Putih",
+      "Minyak Goreng"
+    ]
+  }
+]

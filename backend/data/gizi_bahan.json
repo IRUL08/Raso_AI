@@ -1,0 +1,205 @@
+[
+  {
+    "nama_bahan": "Ayam",
+    "kalori": 239,
+    "protein": 27.0,
+    "karbohidrat": 0.0,
+    "lemak": 14.0
+  },
+  {
+    "nama_bahan": "Bawang Merah",
+    "kalori": 40,
+    "protein": 1.1,
+    "karbohidrat": 9.3,
+    "lemak": 0.1
+  },
+  {
+    "nama_bahan": "Bawang Putih",
+    "kalori": 149,
+    "protein": 6.4,
+    "karbohidrat": 33.1,
+    "lemak": 0.5
+  },
+  {
+    "nama_bahan": "Cabai Merah",
+    "kalori": 40,
+    "protein": 2.0,
+    "karbohidrat": 8.8,
+    "lemak": 0.4
+  },
+  {
+    "nama_bahan": "Jahe",
+    "kalori": 80,
+    "protein": 1.8,
+    "karbohidrat": 17.8,
+    "lemak": 0.8
+  },
+  {
+    "nama_bahan": "Lengkuas",
+    "kalori": 71,
+    "protein": 1.0,
+    "karbohidrat": 15.0,
+    "lemak": 0.3
+  },
+  {
+    "nama_bahan": "Kunyit",
+    "kalori": 312,
+    "protein": 9.7,
+    "karbohidrat": 67.1,
+    "lemak": 3.3
+  },
+  {
+    "nama_bahan": "Santan",
+    "kalori": 230,
+    "protein": 2.3,
+    "karbohidrat": 5.5,
+    "lemak": 24.0
+  },
+  {
+    "nama_bahan": "Minyak Goreng",
+    "kalori": 884,
+    "protein": 0.0,
+    "karbohidrat": 0.0,
+    "lemak": 100.0
+  },
+  {
+    "nama_bahan": "Air Kelapa",
+    "kalori": 19,
+    "protein": 0.7,
+    "karbohidrat": 3.7,
+    "lemak": 0.2
+  },
+  {
+    "nama_bahan": "Serai",
+    "kalori": 99,
+    "protein": 1.8,
+    "karbohidrat": 25.3,
+    "lemak": 0.5
+  },
+  {
+    "nama_bahan": "Daun Salam",
+    "kalori": 313,
+    "protein": 7.6,
+    "karbohidrat": 75.0,
+    "lemak": 8.4
+  },
+  {
+    "nama_bahan": "Daun Jeruk",
+    "kalori": 103,
+    "protein": 5.0,
+    "karbohidrat": 20.0,
+    "lemak": 1.1
+  },
+  {
+    "nama_bahan": "Daging Sapi",
+    "kalori": 250,
+    "protein": 26.0,
+    "karbohidrat": 0.0,
+    "lemak": 15.0
+  },
+  {
+    "nama_bahan": "Cabai Hijau",
+    "kalori": 40,
+    "protein": 2.0,
+    "karbohidrat": 9.0,
+    "lemak": 0.2
+  },
+  {
+    "nama_bahan": "Air Asam Jawa",
+    "kalori": 239,
+    "protein": 2.8,
+    "karbohidrat": 62.5,
+    "lemak": 0.6
+  },
+  {
+    "nama_bahan": "Ikan Kakap",
+    "kalori": 92,
+    "protein": 20.5,
+    "karbohidrat": 0.0,
+    "lemak": 0.7
+  },
+  {
+    "nama_bahan": "Asam Kandis",
+    "kalori": 60,
+    "protein": 0.5,
+    "karbohidrat": 15.0,
+    "lemak": 0.1
+  },
+  {
+    "nama_bahan": "Usus Sapi",
+    "kalori": 94,
+    "protein": 14.8,
+    "karbohidrat": 0.0,
+    "lemak": 3.4
+  },
+  {
+    "nama_bahan": "Telur Ayam",
+    "kalori": 155,
+    "protein": 13.0,
+    "karbohidrat": 1.1,
+    "lemak": 11.0
+  },
+  {
+    "nama_bahan": "Tahu",
+    "kalori": 76,
+    "protein": 8.0,
+    "karbohidrat": 1.9,
+    "lemak": 4.8
+  },
+  {
+    "nama_bahan": "Kemiri",
+    "kalori": 684,
+    "protein": 19.0,
+    "karbohidrat": 18.0,
+    "lemak": 63.0
+  },
+  {
+    "nama_bahan": "Kikil Sapi",
+    "kalori": 131,
+    "protein": 19.5,
+    "karbohidrat": 0.0,
+    "lemak": 5.3
+  },
+  {
+    "nama_bahan": "Ketumbar",
+    "kalori": 298,
+    "protein": 12.4,
+    "karbohidrat": 55.0,
+    "lemak": 17.8
+  },
+  {
+    "nama_bahan": "Tomat",
+    "kalori": 18,
+    "protein": 0.9,
+    "karbohidrat": 3.9,
+    "lemak": 0.2
+  },
+  {
+    "nama_bahan": "Bebek Telur",
+    "kalori": 185,
+    "protein": 12.8,
+    "karbohidrat": 1.5,
+    "lemak": 13.8
+  },
+  {
+    "nama_bahan": "Kelapa Parut",
+    "kalori": 354,
+    "protein": 3.3,
+    "karbohidrat": 15.2,
+    "lemak": 33.5
+  },
+  {
+    "nama_bahan": "Tepung Beras",
+    "kalori": 366,
+    "protein": 6.0,
+    "karbohidrat": 80.0,
+    "lemak": 1.4
+  },
+  {
+    "nama_bahan": "Daun Bawang",
+    "kalori": 32,
+    "protein": 1.8,
+    "karbohidrat": 7.3,
+    "lemak": 0.2
+  }
+]

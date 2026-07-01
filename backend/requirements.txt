@@ -1,0 +1,16 @@
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+pydantic
+pydantic-settings
+python-multipart
+faiss-cpu
+langchain
+langchain-community
+langchain-huggingface<0.2.0
+tensorflow
+pillow==10.2.0
+python-dotenv==1.0.1
+requests==2.31.0
+huggingface-hub
+sentence-transformers
+groq
